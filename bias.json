@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28 23:27 UTC",
+  "updated": "2026-11-29 06:09 UTC",
   "events_today": [],
   "notes": [
     "ry: source unavailable",
@@ -10,14 +10,14 @@
   ],
   "assets": {
     "XAUUSD": {
-      "price": 3639.6,
+      "price": 3668.5,
       "tf": {
         "daily": {
-          "score": 0.0,
+          "score": 0.11,
           "label": "NEUTRAL",
           "dir": "Neutral",
           "pct": 50,
-          "agree": 0.0,
+          "agree": 0.58,
           "factors": 8,
           "asof": "2026-11-27",
           "period": "Outlook for Mon Nov 30 (built from the Fri Nov 27 close)",
@@ -26,7 +26,7 @@
             {
               "key": "trend",
               "name": "Price trend",
-              "reading": "+2.9% since previous close",
+              "reading": "+3.8% since previous close",
               "v": 1,
               "w": 2
             },
@@ -40,7 +40,7 @@
             {
               "key": "ma",
               "name": "Trend (price vs 20d / 50d avg)",
-              "reading": "-5.5% / -10.1%",
+              "reading": "-4.8% / -9.4%",
               "v": -1,
               "w": 1
             },
@@ -54,14 +54,14 @@
             {
               "key": "range",
               "name": "Position in 20-day range",
-              "reading": "29% of the 20d range",
-              "v": -1,
+              "reading": "33% of the 20d range",
+              "v": 0,
               "w": 1
             },
             {
               "key": "mom",
               "name": "10-day momentum vs volatility",
-              "reading": "-0.6 sigma",
+              "reading": "-0.5 sigma",
               "v": 0,
               "w": 1
             },
@@ -84,7 +84,7 @@
             "vs": "the previous day's outlook",
             "prev_label": "MODERATE BEARISH",
             "prev_period": "Close of Wed Nov 25",
-            "score_delta": 0.63,
+            "score_delta": 0.74,
             "flips": [
               {
                 "name": "Price trend",
@@ -95,6 +95,11 @@
                 "name": "Structure (close vs yesterday's range)",
                 "from": -1,
                 "to": 1
+              },
+              {
+                "name": "Position in 20-day range",
+                "from": -1,
+                "to": 0
               },
               {
                 "name": "10-day momentum vs volatility",
@@ -156,13 +161,13 @@
               "close"
             ]
           },
-          "ref_price": 3639.6
+          "ref_price": 3668.5
         },
         "weekly": {
-          "score": -0.4,
-          "label": "MODERATE BEARISH",
+          "score": -0.2,
+          "label": "SLIGHT BEARISH",
           "dir": "Bearish",
-          "pct": 64,
+          "pct": 57,
           "agree": 1.0,
           "factors": 5,
           "asof": "2026-11-27",
@@ -172,21 +177,21 @@
             {
               "key": "range",
               "name": "Position in 20-day range",
-              "reading": "29% of the 20d range",
-              "v": -1,
+              "reading": "33% of the 20d range",
+              "v": 0,
               "w": 1
             },
             {
               "key": "mom",
               "name": "10-day momentum vs volatility",
-              "reading": "-0.6 sigma",
+              "reading": "-0.5 sigma",
               "v": 0,
               "w": 1
             },
             {
               "key": "ma",
               "name": "Trend structure (vs 20d avg)",
-              "reading": "-5.5%",
+              "reading": "-4.8%",
               "v": -1,
               "w": 1
             },
@@ -209,8 +214,13 @@
             "vs": "last week's outlook",
             "prev_label": "MODERATE BEARISH",
             "prev_period": "Week of Nov 16 (Sun to Fri) · day 5/5",
-            "score_delta": 0.1,
+            "score_delta": 0.3,
             "flips": [
+              {
+                "name": "Position in 20-day range",
+                "from": -1,
+                "to": 0
+              },
               {
                 "name": "10-day momentum vs volatility",
                 "from": -1,
@@ -253,7 +263,7 @@
               "cot"
             ]
           },
-          "ref_price": 3639.6
+          "ref_price": 3668.5
         },
         "monthly": {
           "score": -0.75,
@@ -403,14 +413,14 @@
           "supply": [
             {
               "top": 3728.9,
-              "bottom": 3709.8,
+              "bottom": 3709.6,
               "fresh": true,
               "strength": 1.9,
               "kind": "base",
               "formed": "2026-11-19 15:00",
               "rec": 0.78,
               "inside": false,
-              "dist": 1.13,
+              "dist": 1.12,
               "conf": [
                 "4H",
                 "1D"
@@ -455,7 +465,7 @@
           ],
           "demand": [
             {
-              "top": 3590.6,
+              "top": 3590.1,
               "bottom": 3578.8,
               "fresh": true,
               "strength": 2.5,
@@ -463,13 +473,13 @@
               "formed": "2026-11-26 01:00",
               "rec": 0.98,
               "inside": false,
-              "dist": -2.12,
+              "dist": -2.14,
               "conf": [],
               "score": 61,
               "grade": "B"
             },
             {
-              "top": 3494.3,
+              "top": 3494.7,
               "bottom": 3471.1,
               "fresh": true,
               "strength": 1.6,
@@ -477,7 +487,7 @@
               "formed": "2026-11-25 17:00",
               "rec": 0.97,
               "inside": false,
-              "dist": -4.75,
+              "dist": -4.74,
               "conf": [
                 "4H"
               ],
@@ -525,7 +535,7 @@
             },
             {
               "top": 3759.5,
-              "bottom": 3741.2,
+              "bottom": 3741.1,
               "fresh": false,
               "strength": 6.7,
               "kind": "swing",
@@ -579,7 +589,7 @@
         },
         "monthly": {
           "tf": "1D",
-          "price": 3639.6,
+          "price": 3668.5,
           "supply": [
             {
               "top": 3759.5,
@@ -590,7 +600,7 @@
               "formed": "2026-11-20 05:00",
               "rec": 0.98,
               "inside": false,
-              "dist": 1.26,
+              "dist": 0.46,
               "conf": [
                 "1H",
                 "4H"
@@ -607,7 +617,7 @@
               "formed": "2026-11-18 05:00",
               "rec": 0.97,
               "inside": false,
-              "dist": 6.04,
+              "dist": 5.21,
               "conf": [
                 "1H",
                 "4H"
@@ -624,7 +634,7 @@
               "formed": "2026-11-12 05:00",
               "rec": 0.96,
               "inside": false,
-              "dist": 9.92,
+              "dist": 9.05,
               "conf": [],
               "score": 54,
               "grade": "B"
@@ -633,13 +643,7 @@
           "demand": []
         }
       },
-      "cfd": {
-        "price": 3652.32,
-        "yahoo": 3673.1,
-        "offset": -20.78,
-        "ticker": "OANDA:XAUUSD",
-        "ts": 1795908462
-      },
+      "cfd": null,
       "cfd_sym": "GC=F"
     },
     "NASDAQ": {
@@ -1089,7 +1093,7 @@
           "supply": [
             {
               "top": 26949.5,
-              "bottom": 26930.25,
+              "bottom": 26931.5,
               "fresh": true,
               "strength": 5.0,
               "kind": "swing",
@@ -1164,7 +1168,7 @@
           "supply": [
             {
               "top": 27838.0,
-              "bottom": 27788.25,
+              "bottom": 27787.5,
               "fresh": true,
               "strength": 4.9,
               "kind": "swing",
@@ -1181,14 +1185,14 @@
             },
             {
               "top": 28577.5,
-              "bottom": 28297.5,
+              "bottom": 28291.5,
               "fresh": false,
               "strength": 4.0,
               "kind": "base",
               "formed": "2026-11-05 12:00",
               "rec": 0.69,
               "inside": false,
-              "dist": 5.73,
+              "dist": 5.7,
               "conf": [
                 "1H",
                 "1D"
