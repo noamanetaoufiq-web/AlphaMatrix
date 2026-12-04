@@ -1,33 +1,28 @@
 {
-  "updated": "2026-12-04 13:19 UTC",
-  "f_trend": 0,
+  "updated": "2026-12-04 21:50 UTC",
+  "f_trend": 1,
   "f_usd": 1,
   "f_gs": 1,
   "f_lead": 0,
-  "n_trend": 1,
+  "n_trend": 0,
   "n_yld": 0,
   "n_vix": 0,
   "n_ns": 1,
   "season": {},
   "notes": [
-    "Gold 3,660 vs 20d avg 3,772, 5d +0.6% -> trend neutral",
-    "DXY 105.20 (+1.2% 10d), US10Y 5.08% (+0.01 10d) -> strong",
+    "Gold 3,814 vs 20d avg 3,780, 5d +4.8% -> trend bullish",
+    "DXY 104.94 (+1.0% 10d), US10Y 5.02% (-0.03 10d) -> strong",
     "Gold in December: avg +1.0%, up 73% of the last 15 years -> strong",
     "Leading data (ADP/JOLTS/claims vs forecast, 30d): no releases yet -> neutral (ISM: no free source)",
-    "NASDAQ-100 27,611 vs 20d avg 27,102, 5d +6.0% -> trend bullish",
-    "US10Y 5.08% (+0.01 in 10d) -> neutral",
-    "VIX 20.1 (-44% in 10d) -> neutral",
+    "NASDAQ-100 26,895 vs 20d avg 27,115, 5d +0.6% -> trend neutral",
+    "US10Y 5.02% (-0.03 in 10d) -> neutral",
+    "VIX 21.7 (-40% in 10d) -> neutral",
     "n_ns: source unavailable, kept previous value"
   ],
   "lead_hist": [],
   "lead": {},
   "lead_notes": [],
   "lead_debug": [
-    "GASREGW: FAILED The read operation timed out",
-    "DCOILWTICO: FAILED The read operation timed out",
-    "ICSA: FAILED The read operation timed out",
-    "ADPMNUSNERSA: FAILED The read operation timed out",
-    "event Non-Farm Payrolls on 2026-12-04 -> reference month 2026-11",
     "no evidence produced (missing data for the reference month, or no mapped event ahead)"
   ]
 }
