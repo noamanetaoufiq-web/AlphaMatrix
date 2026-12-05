@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 02:55 UTC",
+  "updated": "2026-12-05 03:25 UTC",
   "events_today": [],
   "notes": [
     "ry: source unavailable",
@@ -387,7 +387,7 @@
       "investors": [
         "Large speculators (CFTC, 2026-12-01) are net long 151,238 contracts in gold, -28,310 vs 4 weeks ago: cutting exposure.",
         "VIX 21.7: moderate risk appetite.",
-        "US dollar +3.3% in 1 month: stronger dollar, a headwind for gold."
+        "US dollar +3.4% in 1 month: stronger dollar, a headwind for gold."
       ],
       "source": "Yahoo XAUUSD=X",
       "zones": {
@@ -682,7 +682,7 @@
         "yahoo": 3820.1,
         "offset": -25.51,
         "ticker": "OANDA:XAUUSD",
-        "ts": 1796439347
+        "ts": 1796441106
       },
       "cfd_sym": "GC=F"
     },
@@ -1092,7 +1092,7 @@
         "US10Y 5.02% (+0.13 in 1 month): rising yields pressure growth stocks.",
         "VIX 21.7: moderate risk appetite.",
         "Tech vs S&P 500 over 1 month: -0.7% -> investors are rotating out of tech.",
-        "US dollar +3.3% in 1 month: dollar moving, watch the reaction in risk assets."
+        "US dollar +3.4% in 1 month: dollar moving, watch the reaction in risk assets."
       ],
       "source": "Yahoo NQ=F",
       "zones": {
