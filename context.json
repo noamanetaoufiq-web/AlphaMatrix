@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 03:23 UTC",
+  "updated": "2026-12-05 13:00 UTC",
   "f_trend": 1,
   "f_usd": 1,
   "f_gs": 1,
@@ -10,8 +10,8 @@
   "n_ns": 1,
   "season": {},
   "notes": [
-    "Gold 3,820 vs 20d avg 3,780, 5d +5.0% -> trend bullish",
-    "DXY 104.94 (+1.0% 10d), US10Y 5.02% (-0.03 10d) -> strong",
+    "Gold 3,783 vs 20d avg 3,778, 5d +3.9% -> trend bullish",
+    "DXY 104.90 (+1.0% 10d), US10Y 5.02% (-0.03 10d) -> strong",
     "Gold in December: avg +1.0%, up 73% of the last 15 years -> strong",
     "Leading data (ADP/JOLTS/claims vs forecast, 30d): no releases yet -> neutral (ISM: no free source)",
     "NASDAQ-100 26,895 vs 20d avg 27,115, 5d +0.6% -> trend neutral",
