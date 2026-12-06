@@ -1,74 +1,83 @@
 [
   {
-    "title": "ISM Manufacturing PMI",
+    "title": "Federal Funds Rate",
     "country": "USD",
-    "date": "2026-12-01T10:00:00-05:00",
-    "impact": "Medium",
-    "forecast": "55.0",
-    "previous": "55.5",
-    "actual": ""
-  },
-  {
-    "title": "JOLTS Job Openings",
-    "country": "USD",
-    "date": "2026-12-01T10:00:00-05:00",
-    "impact": "Medium",
-    "forecast": "7.44M",
-    "previous": "7.52M",
-    "actual": ""
-  },
-  {
-    "title": "ISM Services PMI",
-    "country": "USD",
-    "date": "2026-12-03T10:00:00-05:00",
-    "impact": "Medium",
-    "forecast": "54.6",
-    "previous": "54.5",
-    "actual": ""
-  },
-  {
-    "title": "Average Hourly Earnings m/m",
-    "country": "USD",
-    "date": "2026-12-04T08:30:00-05:00",
+    "date": "2026-12-09T14:00:00-05:00",
     "impact": "High",
-    "forecast": "0.3%",
+    "forecast": "4.25%",
+    "previous": "4.00%",
+    "actual": ""
+  },
+  {
+    "title": "FOMC Economic Projections",
+    "country": "USD",
+    "date": "2026-12-09T14:00:00-05:00",
+    "impact": "High",
+    "forecast": "",
+    "previous": "",
+    "actual": ""
+  },
+  {
+    "title": "FOMC Statement",
+    "country": "USD",
+    "date": "2026-12-09T14:00:00-05:00",
+    "impact": "High",
+    "forecast": "",
+    "previous": "",
+    "actual": ""
+  },
+  {
+    "title": "FOMC Press Conference",
+    "country": "USD",
+    "date": "2026-12-09T14:30:00-05:00",
+    "impact": "High",
+    "forecast": "",
+    "previous": "",
+    "actual": ""
+  },
+  {
+    "title": "Core CPI m/m",
+    "country": "USD",
+    "date": "2026-12-10T08:30:00-05:00",
+    "impact": "High",
+    "forecast": "0.2%",
+    "previous": "0.3%",
+    "actual": ""
+  },
+  {
+    "title": "Core CPI y/y",
+    "country": "USD",
+    "date": "2026-12-10T08:30:00-05:00",
+    "impact": "High",
+    "forecast": "2.9%",
+    "previous": "2.6%",
+    "actual": ""
+  },
+  {
+    "title": "CPI m/m",
+    "country": "USD",
+    "date": "2026-12-10T08:30:00-05:00",
+    "impact": "High",
+    "forecast": "-0.1%",
     "previous": "0.4%",
-    "actual": "0.2%"
-  },
-  {
-    "title": "Non-Farm Employment Change",
-    "country": "USD",
-    "date": "2026-12-04T08:30:00-05:00",
-    "impact": "High",
-    "forecast": "92K",
-    "previous": "165K",
-    "actual": "-6K"
-  },
-  {
-    "title": "Unemployment Rate",
-    "country": "USD",
-    "date": "2026-12-04T08:30:00-05:00",
-    "impact": "High",
-    "forecast": "4.1%",
-    "previous": "4.1%",
-    "actual": "4.0%"
-  },
-  {
-    "title": "Prelim UoM Consumer Sentiment",
-    "country": "USD",
-    "date": "2026-12-04T10:00:00-05:00",
-    "impact": "Medium",
-    "forecast": "53.4",
-    "previous": "51.0",
     "actual": ""
   },
   {
-    "title": "Prelim UoM Inflation Expectations",
+    "title": "CPI y/y",
     "country": "USD",
-    "date": "2026-12-04T10:00:00-05:00",
+    "date": "2026-12-10T08:30:00-05:00",
+    "impact": "High",
+    "forecast": "3.7%",
+    "previous": "3.7%",
+    "actual": ""
+  },
+  {
+    "title": "FOMC Member Waller Speaks",
+    "country": "USD",
+    "date": "2026-12-11T14:00:00-05:00",
     "impact": "Medium",
     "forecast": "",
-    "previous": "4.3%",
+    "previous": "",
     "actual": ""
   }
 ]
