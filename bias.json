@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 21:12 UTC",
+  "updated": "2026-12-06 03:02 UTC",
   "events_today": [],
   "notes": [
     "ry: source unavailable",
@@ -442,7 +442,7 @@
             },
             {
               "top": 3904.3,
-              "bottom": 3903.3,
+              "bottom": 3903.4,
               "fresh": false,
               "strength": 4.3,
               "kind": "swing",
@@ -459,7 +459,7 @@
           ],
           "demand": [
             {
-              "top": 3672.0,
+              "top": 3672.3,
               "bottom": 3654.1,
               "fresh": true,
               "strength": 6.8,
@@ -467,7 +467,7 @@
               "formed": "2026-12-04 13:00",
               "rec": 0.98,
               "inside": false,
-              "dist": -2.94,
+              "dist": -2.93,
               "conf": [
                 "4H"
               ],
@@ -475,7 +475,7 @@
               "grade": "A"
             },
             {
-              "top": 3600.7,
+              "top": 3600.2,
               "bottom": 3594.8,
               "fresh": true,
               "strength": 3.1,
@@ -483,7 +483,7 @@
               "formed": "2026-12-02 03:00",
               "rec": 0.87,
               "inside": false,
-              "dist": -4.83,
+              "dist": -4.84,
               "conf": [
                 "4H"
               ],
@@ -491,7 +491,7 @@
               "grade": "A"
             },
             {
-              "top": 3494.7,
+              "top": 3494.3,
               "bottom": 3471.1,
               "fresh": true,
               "strength": 1.6,
@@ -499,7 +499,7 @@
               "formed": "2026-11-25 17:00",
               "rec": 0.74,
               "inside": false,
-              "dist": -7.63,
+              "dist": -7.64,
               "conf": [
                 "4H",
                 "1D"
@@ -532,7 +532,7 @@
             },
             {
               "top": 3894.0,
-              "bottom": 3878.7,
+              "bottom": 3878.6,
               "fresh": false,
               "strength": 4.9,
               "kind": "swing",
@@ -692,7 +692,7 @@
         "yahoo": 3783.3,
         "offset": 11.29,
         "ticker": "OANDA:XAUUSD",
-        "ts": 1796505133
+        "ts": 1796526137
       },
       "cfd_sym": "GC=F"
     },
@@ -1196,7 +1196,7 @@
               "grade": "B"
             },
             {
-              "top": 26254.0,
+              "top": 26253.75,
               "bottom": 26208.5,
               "fresh": true,
               "strength": 3.5,
@@ -1234,14 +1234,14 @@
           "supply": [
             {
               "top": 27838.0,
-              "bottom": 27787.5,
+              "bottom": 27788.25,
               "fresh": false,
               "strength": 4.9,
               "kind": "swing",
               "formed": "2026-11-19 12:00",
               "rec": 0.79,
               "inside": false,
-              "dist": 3.15,
+              "dist": 3.16,
               "conf": [
                 "1H",
                 "1D"
@@ -1251,14 +1251,14 @@
             },
             {
               "top": 28577.5,
-              "bottom": 28291.5,
+              "bottom": 28297.5,
               "fresh": false,
               "strength": 4.0,
               "kind": "base",
               "formed": "2026-11-05 12:00",
               "rec": 0.58,
               "inside": false,
-              "dist": 5.03,
+              "dist": 5.05,
               "conf": [
                 "1H",
                 "1D"
@@ -1286,7 +1286,7 @@
           ],
           "demand": [
             {
-              "top": 26979.0,
+              "top": 26976.75,
               "bottom": 26870.25,
               "fresh": false,
               "strength": 1.8,
@@ -1294,7 +1294,7 @@
               "formed": "2026-11-30 12:00",
               "rec": 0.91,
               "inside": true,
-              "dist": 0.15,
+              "dist": 0.14,
               "conf": [
                 "1H"
               ],
