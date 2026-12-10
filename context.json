@@ -1,33 +1,28 @@
 {
-  "updated": "2026-12-10 09:30 UTC",
+  "updated": "2026-12-10 15:06 UTC",
   "f_trend": 1,
   "f_usd": 1,
   "f_gs": 1,
   "f_lead": 0,
   "n_trend": -1,
-  "n_yld": 0,
+  "n_yld": 1,
   "n_vix": 0,
   "n_ns": 1,
   "season": {},
   "notes": [
-    "Gold 3,786 vs 20d avg 3,726, 5d +0.4% -> trend bullish",
-    "DXY 104.82 (+1.1% 10d), US10Y 4.94% (+0.03 10d) -> strong",
+    "Gold 3,799 vs 20d avg 3,727, 5d +0.7% -> trend bullish",
+    "DXY 105.35 (+1.6% 10d), US10Y 4.98% (+0.13 10d) -> strong",
     "Gold in December: avg +1.0%, up 73% of the last 15 years -> strong",
     "Leading data (ADP/JOLTS/claims vs forecast, 30d): no releases yet -> neutral (ISM: no free source)",
-    "NASDAQ-100 26,852 vs 20d avg 26,983, 5d -1.9% -> trend bearish",
-    "US10Y 4.94% (+0.03 in 10d) -> neutral",
-    "VIX 21.6 (-19% in 10d) -> neutral",
+    "NASDAQ-100 26,719 vs 20d avg 26,900, 5d -3.2% -> trend bearish",
+    "US10Y 4.98% (+0.14 in 10d) -> rising",
+    "VIX 20.4 (-24% in 10d) -> neutral",
     "n_ns: source unavailable, kept previous value"
   ],
   "lead_hist": [],
   "lead": {},
   "lead_notes": [],
   "lead_debug": [
-    "GASREGW: FAILED The read operation timed out",
-    "DCOILWTICO: FAILED The read operation timed out",
-    "ICSA: FAILED The read operation timed out",
-    "ADPMNUSNERSA: FAILED The read operation timed out",
-    "event CPI m/m on 2026-12-10 -> reference month 2026-11",
     "no evidence produced (missing data for the reference month, or no mapped event ahead)"
   ]
 }
