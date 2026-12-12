@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 11:03 UTC",
+  "updated": "2026-12-12 16:38 UTC",
   "events_today": [],
   "notes": [
     "ry: source unavailable",
@@ -691,7 +691,7 @@
         "yahoo": 3743.7,
         "offset": -11.64,
         "ticker": "OANDA:XAUUSD",
-        "ts": 1797073410
+        "ts": 1797093485
       },
       "cfd_sym": "GC=F"
     },
