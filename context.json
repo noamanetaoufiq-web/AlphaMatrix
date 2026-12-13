@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 16:36 UTC",
+  "updated": "2026-12-13 06:46 UTC",
   "f_trend": 0,
   "f_usd": 1,
   "f_gs": 1,
@@ -23,6 +23,11 @@
   "lead": {},
   "lead_notes": [],
   "lead_debug": [
+    "GASREGW: FAILED The read operation timed out",
+    "DCOILWTICO: FAILED The read operation timed out",
+    "ICSA: FAILED The read operation timed out",
+    "ADPMNUSNERSA: FAILED The read operation timed out",
+    "event PPI m/m on 2026-12-15 -> reference month 2026-11",
     "no evidence produced (missing data for the reference month, or no mapped event ahead)"
   ]
 }

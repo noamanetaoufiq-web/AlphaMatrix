@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 16:38 UTC",
+  "updated": "2026-12-13 06:57 UTC",
   "events_today": [],
   "notes": [
     "ry: source unavailable",
@@ -18,7 +18,7 @@
           "dir": "Neutral",
           "pct": 50,
           "agree": 0.0,
-          "factors": 8,
+          "factors": 7,
           "asof": "2026-12-11",
           "period": "Outlook for Mon Dec 14 (built from the Fri Dec 11 close)",
           "status": "upcoming",
@@ -71,20 +71,13 @@
               "reading": "-0.2%",
               "v": 0,
               "w": 1.5
-            },
-            {
-              "key": "vix",
-              "name": "Fear (VIX)",
-              "reading": "VIX 23.2",
-              "v": 0,
-              "w": 0.5
             }
           ],
           "changes": {
             "vs": "the previous day's outlook",
             "prev_label": "SLIGHT BEARISH",
             "prev_period": "Close of Thu Dec 10",
-            "score_delta": 0.32,
+            "score_delta": 0.39,
             "flips": [
               {
                 "name": "Price trend",
@@ -95,31 +88,18 @@
                 "name": "US dollar (DXY)",
                 "from": -1,
                 "to": 0
-              },
-              {
-                "name": "Fear (VIX)",
-                "from": 1,
-                "to": 0
               }
             ]
           },
           "target": "2026-12-14",
           "built_from": "2026-12-11",
           "backtest": {
-            "n": 352,
-            "winrate": 0.497,
+            "n": 350,
+            "winrate": 0.494,
             "factors": {
               "trend": {
-                "n": 337,
-                "wr": 0.484
-              },
-              "usd": {
-                "n": 173,
-                "wr": 0.509
-              },
-              "vix": {
-                "n": 45,
-                "wr": 0.489
+                "n": 336,
+                "wr": 0.482
               },
               "struct": {
                 "n": 209,
@@ -140,10 +120,15 @@
               "mom": {
                 "n": 118,
                 "wr": 0.585
+              },
+              "usd": {
+                "n": 172,
+                "wr": 0.506
               }
             },
             "disabled": [
-              "close"
+              "close",
+              "vix"
             ]
           },
           "ref_price": 3743.7
@@ -414,7 +399,7 @@
               "strength": 5.3,
               "kind": "swing",
               "formed": "2026-12-10 13:00",
-              "rec": 0.94,
+              "rec": 0.93,
               "inside": false,
               "dist": 2.48,
               "conf": [
@@ -425,12 +410,12 @@
             },
             {
               "top": 3881.2,
-              "bottom": 3876.9,
+              "bottom": 3876.8,
               "fresh": true,
               "strength": 3.6,
               "kind": "swing",
               "formed": "2026-12-09 21:00",
-              "rec": 0.91,
+              "rec": 0.9,
               "inside": false,
               "dist": 3.56,
               "conf": [
@@ -459,23 +444,7 @@
               "grade": "A"
             },
             {
-              "top": 3672.3,
-              "bottom": 3654.1,
-              "fresh": false,
-              "strength": 6.8,
-              "kind": "swing",
-              "formed": "2026-12-04 13:00",
-              "rec": 0.75,
-              "inside": false,
-              "dist": -1.91,
-              "conf": [
-                "4H"
-              ],
-              "score": 70,
-              "grade": "A"
-            },
-            {
-              "top": 3600.2,
+              "top": 3600.7,
               "bottom": 3594.8,
               "fresh": true,
               "strength": 3.1,
@@ -483,12 +452,29 @@
               "formed": "2026-12-02 03:00",
               "rec": 0.64,
               "inside": false,
-              "dist": -3.83,
+              "dist": -3.82,
               "conf": [
                 "4H",
                 "1D"
               ],
               "score": 83,
+              "grade": "A"
+            },
+            {
+              "top": 3494.7,
+              "bottom": 3471.1,
+              "fresh": true,
+              "strength": 1.6,
+              "kind": "base",
+              "formed": "2026-11-25 17:00",
+              "rec": 0.51,
+              "inside": false,
+              "dist": -6.65,
+              "conf": [
+                "4H",
+                "1D"
+              ],
+              "score": 74,
               "grade": "A"
             }
           ]
@@ -532,14 +518,14 @@
             },
             {
               "top": 3894.0,
-              "bottom": 3878.6,
+              "bottom": 3878.7,
               "fresh": false,
               "strength": 4.9,
               "kind": "swing",
               "formed": "2026-11-17 12:00",
               "rec": 0.65,
               "inside": false,
-              "dist": 3.6,
+              "dist": 3.61,
               "conf": [
                 "1H",
                 "1D"
@@ -550,35 +536,36 @@
           ],
           "demand": [
             {
-              "top": 3687.5,
-              "bottom": 3663.1,
-              "fresh": true,
-              "strength": 1.0,
-              "kind": "base",
-              "formed": "2026-12-11 04:00",
-              "rec": 0.98,
-              "inside": false,
-              "dist": -1.5,
-              "conf": [
-                "1H"
-              ],
-              "score": 69,
-              "grade": "A"
-            },
-            {
-              "top": 3654.1,
+              "top": 3679.2,
               "bottom": 3653.9,
               "fresh": false,
-              "strength": 4.3,
-              "kind": "swing",
-              "formed": "2026-12-04 08:00",
-              "rec": 0.88,
+              "strength": 1.7,
+              "kind": "base",
+              "formed": "2026-12-04 12:00",
+              "rec": 0.89,
               "inside": false,
-              "dist": -2.39,
+              "dist": -1.72,
               "conf": [
                 "1H"
               ],
-              "score": 71,
+              "score": 57,
+              "grade": "B"
+            },
+            {
+              "top": 3611.9,
+              "bottom": 3594.8,
+              "fresh": false,
+              "strength": 3.0,
+              "kind": "swing",
+              "formed": "2026-12-02 00:00",
+              "rec": 0.84,
+              "inside": false,
+              "dist": -3.52,
+              "conf": [
+                "1H",
+                "1D"
+              ],
+              "score": 67,
               "grade": "A"
             },
             {
@@ -592,9 +579,10 @@
               "inside": false,
               "dist": -7.24,
               "conf": [
+                "1H",
                 "1D"
               ],
-              "score": 70,
+              "score": 75,
               "grade": "A"
             }
           ]
@@ -678,21 +666,16 @@
               "inside": false,
               "dist": -5.97,
               "conf": [
+                "1H",
                 "4H"
               ],
-              "score": 82,
+              "score": 87,
               "grade": "A"
             }
           ]
         }
       },
-      "cfd": {
-        "price": 3732.05,
-        "yahoo": 3743.7,
-        "offset": -11.64,
-        "ticker": "OANDA:XAUUSD",
-        "ts": 1797093485
-      },
+      "cfd": null,
       "cfd_sym": "GC=F"
     },
     "NASDAQ": {
@@ -795,43 +778,43 @@
           "target": "2026-12-14",
           "built_from": "2026-12-11",
           "backtest": {
-            "n": 362,
-            "winrate": 0.522,
+            "n": 361,
+            "winrate": 0.524,
             "factors": {
-              "ma": {
-                "n": 302,
-                "wr": 0.536
-              },
-              "range": {
-                "n": 295,
-                "wr": 0.522
-              },
-              "mom": {
-                "n": 113,
-                "wr": 0.566
-              },
-              "usd": {
-                "n": 173,
-                "wr": 0.497
-              },
-              "lead": {
-                "n": 291,
-                "wr": 0.495
-              },
               "trend": {
                 "n": 307,
                 "wr": 0.495
               },
+              "ma": {
+                "n": 301,
+                "wr": 0.538
+              },
+              "range": {
+                "n": 294,
+                "wr": 0.524
+              },
+              "mom": {
+                "n": 112,
+                "wr": 0.571
+              },
+              "lead": {
+                "n": 290,
+                "wr": 0.493
+              },
               "close": {
                 "n": 275,
                 "wr": 0.524
+              },
+              "usd": {
+                "n": 172,
+                "wr": 0.494
               }
             },
             "disabled": [
-              "macd",
-              "y10",
               "vix",
-              "struct"
+              "struct",
+              "y10",
+              "macd"
             ]
           },
           "ref_price": 26322.5
@@ -1126,7 +1109,7 @@
               "top": 27030.75,
               "bottom": 26929.5,
               "fresh": false,
-              "strength": 5.4,
+              "strength": 5.5,
               "kind": "swing",
               "formed": "2026-12-10 14:00",
               "rec": 0.94,
@@ -1176,21 +1159,21 @@
           ],
           "demand": [
             {
-              "top": 25991.75,
+              "top": 25990.5,
               "bottom": 25961.0,
               "fresh": true,
               "strength": 3.5,
               "kind": "swing",
               "formed": "2026-12-11 15:00",
-              "rec": 0.99,
+              "rec": 0.98,
               "inside": false,
               "dist": -1.26,
               "conf": [],
-              "score": 70,
+              "score": 69,
               "grade": "A"
             },
             {
-              "top": 25701.0,
+              "top": 25700.0,
               "bottom": 25638.25,
               "fresh": false,
               "strength": 4.0,
@@ -1230,7 +1213,7 @@
           "supply": [
             {
               "top": 27058.0,
-              "bottom": 26997.5,
+              "bottom": 26997.25,
               "fresh": false,
               "strength": 4.4,
               "kind": "swing",
@@ -1247,7 +1230,7 @@
             },
             {
               "top": 27792.75,
-              "bottom": 27613.0,
+              "bottom": 27612.5,
               "fresh": false,
               "strength": 3.2,
               "kind": "swing",
@@ -1264,7 +1247,7 @@
             },
             {
               "top": 27838.0,
-              "bottom": 27788.25,
+              "bottom": 27787.5,
               "fresh": false,
               "strength": 4.9,
               "kind": "swing",
@@ -1282,7 +1265,7 @@
           ],
           "demand": [
             {
-              "top": 25855.75,
+              "top": 25857.0,
               "bottom": 25734.25,
               "fresh": true,
               "strength": 1.2,
