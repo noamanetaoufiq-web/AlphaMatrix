@@ -18,27 +18,26 @@ def post(url, headers, body, timeout=40):
 
 def ask(prompt):
     msgs = [{"role": "system", "content": "You are a cautious macro analyst for gold (XAUUSD) and NASDAQ. Be concrete and short (max 70 words). English only. Never give a certainty; state what would invalidate the view."}, {"role": "user", "content": prompt}]
-    k = os.environ.get("GROQ_API_KEY")
-    if k:
+    def keys(n):
+        return [v for v in (os.environ.get(n), os.environ.get(n + "_2")) if v]
+    for k in keys("GROQ_API_KEY"):
         try:
             j = post("https://api.groq.com/openai/v1/chat/completions", {"Authorization": "Bearer " + k}, {"model": "llama-3.3-70b-versatile", "messages": msgs, "temperature": 0.2, "max_tokens": 220})
             return j["choices"][0]["message"]["content"].strip(), "groq"
         except Exception as e:
-            print("groq failed", e)
-    k = os.environ.get("MISTRAL_API_KEY")
-    if k:
+            print("groq key failed", e)
+    for k in keys("MISTRAL_API_KEY"):
         try:
             j = post("https://api.mistral.ai/v1/chat/completions", {"Authorization": "Bearer " + k}, {"model": "mistral-small-latest", "messages": msgs, "temperature": 0.2, "max_tokens": 220})
             return j["choices"][0]["message"]["content"].strip(), "mistral"
         except Exception as e:
-            print("mistral failed", e)
-    k = os.environ.get("GEMINI_API_KEY")
-    if k:
+            print("mistral key failed", e)
+    for k in keys("GEMINI_API_KEY"):
         try:
             j = post("https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=" + k, {}, {"contents": [{"parts": [{"text": msgs[0]["content"] + "\n\n" + prompt}]}]})
             return j["candidates"][0]["content"]["parts"][0]["text"].strip(), "gemini"
         except Exception as e:
-            print("gemini failed", e)
+            print("gemini key failed", e)
     return None, None
 
 def main():
