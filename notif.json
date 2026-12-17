@@ -1,0 +1,14 @@
+{
+ "updated": "2026-12-17T23:03+00:00",
+ "sessions": {
+  "2026-12-17_ny": {
+   "texts": [
+    "Hey {name}, the New York session is now open. Gold London session: high 3711.10, low 3689.40, range 21.70, closed up (3708.20). London swept the high of the Asia range (Asia 3671.00-3704.70). NASD"
+   ],
+   "recap": "Gold London session: high 3711.10, low 3689.40, range 21.70, closed up (3708.20). London swept the high of the Asia range (Asia 3671.00-3704.70). NASDAQ London session: high 27064.50, low 26803.25, range 261.25, closed up (27008.75). London swept the high of the Asia range (Asia 26500.50-26885.00).",
+   "plan": "",
+   "src": "template",
+   "at": "2026-12-17T23:03+00:00"
+  }
+ }
+}
