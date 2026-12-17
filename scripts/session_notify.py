@@ -60,7 +60,11 @@ def main():
     now = datetime.now(timezone.utc)
     h = now.hour + now.minute / 60
     idx = next((i for i, s in enumerate(SESS) if s[1] <= h < s[1] + 3), None)
-    if idx is None or now.weekday() >= 5:
+    manual = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+    if manual and (idx is None or now.weekday() >= 5):
+        idx = next((i for i, s in enumerate(SESS) if s[1] <= h < s[2]), 2)  # manual test: use the session of the moment
+        print("manual run, using session", SESS[idx][0])
+    elif idx is None or now.weekday() >= 5:
         print("not a session start window"); return
     day = now.date().isoformat(); key = "%s_%s" % (day, SESS[idx][0])
     old = {}
