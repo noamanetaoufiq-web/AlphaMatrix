@@ -16,19 +16,21 @@ def post(url, headers, body, timeout=40):
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.load(r)
 
-def ask(prompt):
-    msgs = [{"role": "system", "content": "You are a cautious macro analyst for gold (XAUUSD) and NASDAQ. Be concrete and short (max 70 words). English only. Never give a certainty; state what would invalidate the view."}, {"role": "user", "content": prompt}]
+SYS = "You are a cautious macro analyst for gold (XAUUSD) and NASDAQ. Be concrete and short (max 70 words). English only. Never give a certainty; state what would invalidate the view."
+
+def ask(prompt, system=None, max_tokens=220):
+    msgs = [{"role": "system", "content": system or SYS}, {"role": "user", "content": prompt}]
     def keys(n):
         return [v for v in (os.environ.get(n), os.environ.get(n + "_2")) if v]
     for k in keys("GROQ_API_KEY"):
         try:
-            j = post("https://api.groq.com/openai/v1/chat/completions", {"Authorization": "Bearer " + k}, {"model": "llama-3.3-70b-versatile", "messages": msgs, "temperature": 0.2, "max_tokens": 220})
+            j = post("https://api.groq.com/openai/v1/chat/completions", {"Authorization": "Bearer " + k}, {"model": "llama-3.3-70b-versatile", "messages": msgs, "temperature": 0.2, "max_tokens": max_tokens})
             return j["choices"][0]["message"]["content"].strip(), "groq"
         except Exception as e:
             print("groq key failed", e)
     for k in keys("MISTRAL_API_KEY"):
         try:
-            j = post("https://api.mistral.ai/v1/chat/completions", {"Authorization": "Bearer " + k}, {"model": "mistral-small-latest", "messages": msgs, "temperature": 0.2, "max_tokens": 220})
+            j = post("https://api.mistral.ai/v1/chat/completions", {"Authorization": "Bearer " + k}, {"model": "mistral-small-latest", "messages": msgs, "temperature": 0.2, "max_tokens": max_tokens})
             return j["choices"][0]["message"]["content"].strip(), "mistral"
         except Exception as e:
             print("mistral key failed", e)
@@ -78,4 +80,5 @@ def main():
     json.dump({"updated": now.isoformat(timespec="minutes"), "notes": notes}, open("ai.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("notes written:", done)
 
-main()
+if __name__ == "__main__":
+    main()
