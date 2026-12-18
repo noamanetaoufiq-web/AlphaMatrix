@@ -56,6 +56,26 @@ def facts(name, cs, day, cur_idx):
         pass
     return t
 
+def short(name, cs, day, idx):
+    """one short plain sentence about the session that just ended"""
+    today = datetime.fromisoformat(day).date()
+    if idx == 0:
+        st = stat(cs, prev_weekday(today).isoformat(), 13, 20); lab = "New York"
+    else:
+        st = stat(cs, day, SESS[idx - 1][1], SESS[idx - 1][2]); lab = SESS[idx - 1][3]
+    if not st:
+        return ""
+    s = "%s: %s closed %s" % (name, lab, "higher" if st["c"] > st["o"] else "lower")
+    if idx == 2:
+        asia = stat(cs, day, 0, 7)
+        if asia:
+            sh, sl = st["h"] > asia["h"], st["l"] < asia["l"]
+            if sh and sl: s += ", took both sides of Asia"
+            elif sh: s += ", swept the Asia high"
+            elif sl: s += ", swept the Asia low"
+            else: s += ", stayed inside Asia"
+    return s + "."
+
 def main():
     now = datetime.now(timezone.utc)
     h = now.hour + now.minute / 60
@@ -73,9 +93,10 @@ def main():
     ses = old.get("sessions", {})
     if ses.get(key, {}).get("src") not in (None, "template"):
         print("already done", key); return
-    fx = []
+    fx = []; short_facts = []
     for n, sym in SYMS.items():
-        try: fx.append(facts(n, candles(sym), day, idx))
+        try:
+            cs = candles(sym); fx.append(facts(n, cs, day, idx)); short_facts.append(short(n, cs, day, idx))
         except Exception as e: fx.append("%s: data unavailable." % n); print("candles failed", n, e)
     name = SESS[idx][3]
     recap_facts = " ".join(fx)
@@ -95,7 +116,8 @@ def main():
         except Exception as e:
             print("bad AI json", e)
     if not item:
-        item = {"texts": ["Hey {name}, the %s session is now open. %s" % (name, recap_facts[:150])], "recap": recap_facts[:300], "plan": "", "src": "template"}
+        short = " ".join(f for f in short_facts if f)
+        item = {"texts": ["Hey {name}, the %s session is now open. %s" % (name, short)[:230], "{name}, %s just started. %s" % (name, short)[:230]], "recap": short[:300], "plan": "", "src": "template"}
     item["at"] = now.isoformat(timespec="minutes")
     ses[key] = item
     for k in sorted(ses)[:-12]:
