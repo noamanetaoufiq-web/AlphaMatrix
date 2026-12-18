@@ -2,7 +2,7 @@
 """Writes ai.json: a short AI read for each upcoming high-impact event (next 36h).
 Keys come ONLY from GitHub Secrets (GROQ_API_KEY, MISTRAL_API_KEY, GEMINI_API_KEY). Never put them in the repo or index.html.
 The AI only explains/second-guesses the existing scenario model: it never replaces the real numbers."""
-import json, os, re, sys, time, urllib.request
+import json, os, re, sys, time, urllib.request, urllib.error
 from datetime import datetime, timezone, timedelta
 
 def load(p):
@@ -12,13 +12,18 @@ def load(p):
         return None
 
 def post(url, headers, body, timeout=40):
-    req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json", **headers})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.load(r)
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "User-Agent": "alpha-matrix/1.0", **headers})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError("HTTP %s %s" % (e.code, e.read()[:200].decode("utf-8", "ignore")))
 
 SYS = "You are a cautious macro analyst for gold (XAUUSD) and NASDAQ. Be concrete and short (max 70 words). English only. Never give a certainty; state what would invalidate the view."
 
 def ask(prompt, system=None, max_tokens=220):
+    ks = [n for n in ("GROQ_API_KEY","GROQ_API_KEY_2","MISTRAL_API_KEY","MISTRAL_API_KEY_2","GEMINI_API_KEY") if os.environ.get(n)]
+    print("AI keys visible to the script:", ks or "NONE (add them in GitHub Secrets)")
     msgs = [{"role": "system", "content": system or SYS}, {"role": "user", "content": prompt}]
     def keys(n):
         return [v for v in (os.environ.get(n), os.environ.get(n + "_2")) if v]
@@ -36,7 +41,7 @@ def ask(prompt, system=None, max_tokens=220):
             print("mistral key failed", e)
     for k in keys("GEMINI_API_KEY"):
         try:
-            j = post("https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=" + k, {}, {"contents": [{"parts": [{"text": msgs[0]["content"] + "\n\n" + prompt}]}]})
+            j = post("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=" + k, {}, {"contents": [{"parts": [{"text": msgs[0]["content"] + "\n\n" + prompt}]}]})
             return j["candidates"][0]["content"]["parts"][0]["text"].strip(), "gemini"
         except Exception as e:
             print("gemini key failed", e)
