@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from ai_brief import ask
 
 SESS = [("asia", 0, 7, "Asia"), ("london", 7, 13, "London"), ("ny", 13, 20, "New York")]
-SYMS = {"Gold": "GC=F", "NASDAQ": "NQ=F"}
+SYMS = {"Gold": ["XAUUSD=X", "GC=F"], "NASDAQ": ["NQ=F"]}  # gold: spot first (same levels as the broker), futures as fallback
 
 def candles(sym):
     u = "https://query1.finance.yahoo.com/v8/finance/chart/%s?range=7d&interval=15m" % sym
@@ -94,9 +94,19 @@ def main():
     if ses.get(key, {}).get("src") not in (None, "template"):
         print("already done", key); return
     fx = []; short_facts = []
-    for n, sym in SYMS.items():
+    for n, syms in SYMS.items():
         try:
-            cs = candles(sym); fx.append(facts(n, cs, day, idx)); short_facts.append(short(n, cs, day, idx))
+            cs = None
+            for sym in syms:
+                try:
+                    c = candles(sym)
+                    if len(c) >= 100:
+                        cs = c; print(n, "source", sym); break
+                except Exception as e:
+                    print("candles failed", sym, e)
+            if cs is None:
+                raise RuntimeError("no candles")
+            fx.append(facts(n, cs, day, idx)); short_facts.append(short(n, cs, day, idx))
         except Exception as e: fx.append("%s: data unavailable." % n); print("candles failed", n, e)
     name = SESS[idx][3]
     recap_facts = " ".join(fx)
