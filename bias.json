@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 22:41 UTC",
+  "updated": "2026-12-19 00:28 UTC",
   "events_today": [],
   "notes": [
     "ry: source unavailable",
@@ -388,14 +388,14 @@
           "supply": [
             {
               "top": 3748.2,
-              "bottom": 3740.7,
+              "bottom": 3740.9,
               "fresh": false,
               "strength": 2.9,
               "kind": "swing",
               "formed": "2026-12-15 18:00",
               "rec": 0.85,
               "inside": false,
-              "dist": 1.78,
+              "dist": 1.79,
               "conf": [
                 "4H"
               ],
@@ -439,7 +439,7 @@
           ],
           "demand": [
             {
-              "top": 3637.7,
+              "top": 3637.5,
               "bottom": 3632.7,
               "fresh": false,
               "strength": 3.7,
@@ -456,7 +456,7 @@
               "grade": "A"
             },
             {
-              "top": 3600.2,
+              "top": 3600.7,
               "bottom": 3594.8,
               "fresh": true,
               "strength": 3.1,
@@ -464,7 +464,7 @@
               "formed": "2026-12-02 03:00",
               "rec": 0.41,
               "inside": false,
-              "dist": -2.04,
+              "dist": -2.02,
               "conf": [
                 "4H",
                 "1D"
@@ -473,7 +473,7 @@
               "grade": "A"
             },
             {
-              "top": 3494.3,
+              "top": 3494.7,
               "bottom": 3471.1,
               "fresh": true,
               "strength": 1.6,
@@ -481,7 +481,7 @@
               "formed": "2026-11-25 17:00",
               "rec": 0.28,
               "inside": false,
-              "dist": -4.92,
+              "dist": -4.91,
               "conf": [
                 "4H",
                 "1D"
@@ -497,14 +497,14 @@
           "supply": [
             {
               "top": 3826.0,
-              "bottom": 3788.5,
+              "bottom": 3788.1,
               "fresh": true,
               "strength": 1.0,
               "kind": "base",
               "formed": "2026-12-10 12:00",
               "rec": 0.87,
               "inside": false,
-              "dist": 3.09,
+              "dist": 3.07,
               "conf": [
                 "1H",
                 "1D"
@@ -549,7 +549,7 @@
           ],
           "demand": [
             {
-              "top": 3637.7,
+              "top": 3637.5,
               "bottom": 3632.7,
               "fresh": true,
               "strength": 3.3,
@@ -694,7 +694,7 @@
         "yahoo": 3675.1,
         "offset": -17.21,
         "ticker": "OANDA:XAUUSD",
-        "ts": 1797633663
+        "ts": 1797640083
       },
       "cfd_sym": "GC=F"
     },
@@ -1127,7 +1127,7 @@
               "grade": "A"
             },
             {
-              "top": 26828.0,
+              "top": 26827.75,
               "bottom": 26803.25,
               "fresh": true,
               "strength": 4.1,
@@ -1135,7 +1135,7 @@
               "formed": "2026-12-17 08:00",
               "rec": 0.92,
               "inside": false,
-              "dist": -4.61,
+              "dist": -4.62,
               "conf": [
                 "4H"
               ],
@@ -1150,14 +1150,14 @@
           "supply": [
             {
               "top": 28577.5,
-              "bottom": 28297.5,
+              "bottom": 28291.5,
               "fresh": false,
               "strength": 4.0,
               "kind": "base",
               "formed": "2026-11-05 12:00",
               "rec": 0.38,
               "inside": false,
-              "dist": 0.61,
+              "dist": 0.59,
               "conf": [
                 "1D"
               ],
@@ -1182,7 +1182,7 @@
             },
             {
               "top": 29707.25,
-              "bottom": 29566.0,
+              "bottom": 29566.25,
               "fresh": true,
               "strength": 2.1,
               "kind": "base",
@@ -1199,7 +1199,7 @@
           ],
           "demand": [
             {
-              "top": 26221.25,
+              "top": 26221.5,
               "bottom": 26062.0,
               "fresh": true,
               "strength": 5.2,
@@ -1229,7 +1229,7 @@
               "grade": "A"
             },
             {
-              "top": 25745.75,
+              "top": 25745.25,
               "bottom": 25638.25,
               "fresh": true,
               "strength": 2.3,
