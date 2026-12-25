@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 02:14 UTC",
+  "updated": "2026-12-25 09:58 UTC",
   "events_today": [],
   "notes": [
     "ry: source unavailable",
@@ -21,7 +21,7 @@
           "factors": 6,
           "asof": "2026-12-24",
           "period": "Outlook for Fri Dec 25 (built from the Thu Dec 24 close)",
-          "status": "upcoming",
+          "status": "active",
           "drivers": [
             {
               "key": "struct",
@@ -429,7 +429,7 @@
           ],
           "demand": [
             {
-              "top": 3627.7,
+              "top": 3628.0,
               "bottom": 3621.4,
               "fresh": true,
               "strength": 2.8,
@@ -437,7 +437,7 @@
               "formed": "2026-12-24 01:00",
               "rec": 0.98,
               "inside": false,
-              "dist": -0.52,
+              "dist": -0.51,
               "conf": [
                 "1D"
               ],
@@ -461,7 +461,7 @@
               "grade": "A"
             },
             {
-              "top": 3494.3,
+              "top": 3494.7,
               "bottom": 3471.1,
               "fresh": true,
               "strength": 1.6,
@@ -469,7 +469,7 @@
               "formed": "2026-11-25 17:00",
               "rec": 0.12,
               "inside": false,
-              "dist": -4.18,
+              "dist": -4.17,
               "conf": [
                 "4H",
                 "1D"
@@ -485,14 +485,14 @@
           "supply": [
             {
               "top": 3708.0,
-              "bottom": 3691.5,
+              "bottom": 3691.8,
               "fresh": true,
               "strength": 3.1,
               "kind": "swing",
               "formed": "2026-12-21 00:00",
               "rec": 0.93,
               "inside": false,
-              "dist": 1.23,
+              "dist": 1.24,
               "conf": [
                 "1H"
               ],
@@ -662,7 +662,7 @@
         "yahoo": 3647.4,
         "offset": -10.36,
         "ticker": "OANDA:XAUUSD",
-        "ts": 1798164855
+        "ts": 1798192728
       },
       "cfd_sym": "GC=F"
     },
@@ -678,7 +678,7 @@
           "factors": 7,
           "asof": "2026-12-24",
           "period": "Outlook for Fri Dec 25 (built from the Thu Dec 24 close)",
-          "status": "upcoming",
+          "status": "active",
           "drivers": [
             {
               "key": "trend",
@@ -1093,7 +1093,7 @@
           "supply": [],
           "demand": [
             {
-              "top": 27754.0,
+              "top": 27755.25,
               "bottom": 27701.0,
               "fresh": true,
               "strength": 4.2,
@@ -1107,7 +1107,7 @@
               "grade": "A"
             },
             {
-              "top": 27678.0,
+              "top": 27676.25,
               "bottom": 27648.0,
               "fresh": true,
               "strength": 2.2,
@@ -1115,7 +1115,7 @@
               "formed": "2026-12-23 06:00",
               "rec": 0.95,
               "inside": false,
-              "dist": -2.1,
+              "dist": -2.11,
               "conf": [
                 "4H"
               ],
@@ -1146,14 +1146,14 @@
           "supply": [
             {
               "top": 28577.5,
-              "bottom": 28297.5,
+              "bottom": 28291.5,
               "fresh": false,
               "strength": 4.0,
               "kind": "base",
               "formed": "2026-11-05 12:00",
               "rec": 0.3,
               "inside": false,
-              "dist": 0.09,
+              "dist": 0.07,
               "conf": [
                 "1D"
               ],
@@ -1162,7 +1162,7 @@
             },
             {
               "top": 29707.25,
-              "bottom": 29566.0,
+              "bottom": 29566.25,
               "fresh": true,
               "strength": 2.1,
               "kind": "base",
@@ -1195,7 +1195,7 @@
           ],
           "demand": [
             {
-              "top": 26221.25,
+              "top": 26221.5,
               "bottom": 26062.0,
               "fresh": true,
               "strength": 5.2,
@@ -1203,7 +1203,7 @@
               "formed": "2026-12-16 16:00",
               "rec": 0.88,
               "inside": false,
-              "dist": -7.26,
+              "dist": -7.25,
               "conf": [],
               "score": 73,
               "grade": "A"
@@ -1223,7 +1223,7 @@
               "grade": "A"
             },
             {
-              "top": 25745.75,
+              "top": 25745.25,
               "bottom": 25638.25,
               "fresh": true,
               "strength": 2.3,
