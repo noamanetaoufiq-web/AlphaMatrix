@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 02:48 UTC",
+  "updated": "2026-12-26 09:31 UTC",
   "events_today": [],
   "notes": [
     "ry: source unavailable",
@@ -129,21 +129,21 @@
           "ref_price": 3646.7
         },
         "weekly": {
-          "score": 0.23,
-          "label": "SLIGHT BULLISH",
-          "dir": "Bullish",
-          "pct": 59,
-          "agree": 1.0,
+          "score": -0.08,
+          "label": "NEUTRAL",
+          "dir": "Neutral",
+          "pct": 50,
+          "agree": 0.57,
           "factors": 6,
-          "asof": "2026-12-18",
-          "period": "Outlook for the week of Dec 21 (built from the week ending Fri Dec 18)",
-          "status": "active",
+          "asof": "2026-12-24",
+          "period": "Outlook for the week of Dec 28 (built from the week ending Thu Dec 24)",
+          "status": "upcoming",
           "drivers": [
             {
               "key": "range",
               "name": "Position in 20-day range",
-              "reading": "55% of the 20d range",
-              "v": 0,
+              "reading": "29% of the 20d range",
+              "v": -1,
               "w": 1
             },
             {
@@ -156,21 +156,21 @@
             {
               "key": "ma",
               "name": "Trend structure (vs 20d avg)",
-              "reading": "-0.3%",
-              "v": 0,
+              "reading": "-1.5%",
+              "v": -1,
               "w": 1
             },
             {
               "key": "usd",
               "name": "US dollar (DXY)",
-              "reading": "+0.7%",
+              "reading": "-0.2%",
               "v": 0,
               "w": 1.5
             },
             {
               "key": "vix",
               "name": "Fear (VIX)",
-              "reading": "VIX 17.4",
+              "reading": "VIX 14.8",
               "v": 0,
               "w": 0.5
             },
@@ -185,18 +185,23 @@
           "changes": {
             "vs": "last week's outlook",
             "prev_label": "SLIGHT BULLISH",
-            "prev_period": "Week of Dec 07 (Sun to Fri) · day 5/5",
-            "score_delta": -0.15,
+            "prev_period": "Week of Dec 14 (Sun to Fri) · day 5/5",
+            "score_delta": -0.31,
             "flips": [
               {
+                "name": "Position in 20-day range",
+                "from": 0,
+                "to": -1
+              },
+              {
                 "name": "Trend structure (vs 20d avg)",
-                "from": 1,
-                "to": 0
+                "from": 0,
+                "to": -1
               }
             ]
           },
-          "target": "2026-12-21",
-          "built_from": "2026-12-18",
+          "target": "2026-12-28",
+          "built_from": "2026-12-24",
           "backtest": {
             "n": 71,
             "winrate": 0.549,
@@ -228,7 +233,7 @@
               "macd"
             ]
           },
-          "ref_price": 3677.9
+          "ref_price": 3646.7
         },
         "monthly": {
           "score": -0.38,
@@ -662,7 +667,7 @@
         "yahoo": 3647.4,
         "offset": -10.36,
         "ticker": "OANDA:XAUUSD",
-        "ts": 1798253316
+        "ts": 1798277476
       },
       "cfd_sym": "GC=F"
     },
@@ -798,62 +803,62 @@
           "ref_price": 28272.5
         },
         "weekly": {
-          "score": 0.63,
-          "label": "MODERATE BULLISH",
+          "score": 0.74,
+          "label": "STRONG BULLISH",
           "dir": "Bullish",
-          "pct": 75,
+          "pct": 79,
           "agree": 1.0,
           "factors": 8,
-          "asof": "2026-12-18",
-          "period": "Outlook for the week of Dec 21 (built from the week ending Fri Dec 18)",
-          "status": "active",
+          "asof": "2026-12-24",
+          "period": "Outlook for the week of Dec 28 (built from the week ending Thu Dec 24)",
+          "status": "upcoming",
           "drivers": [
             {
               "key": "trend",
               "name": "Price trend",
-              "reading": "+4.0% since Sunday open",
+              "reading": "+3.3% since Sunday open",
               "v": 1,
               "w": 2
             },
             {
               "key": "range",
               "name": "Position in 20-day range",
-              "reading": "85% of the 20d range",
+              "reading": "96% of the 20d range",
               "v": 1,
               "w": 1
             },
             {
               "key": "mom",
               "name": "10-day momentum vs volatility",
-              "reading": "+0.2 sigma",
-              "v": 0,
+              "reading": "+1.1 sigma",
+              "v": 1,
               "w": 1
             },
             {
               "key": "ma",
               "name": "Trend structure (vs 20d avg)",
-              "reading": "+2.7%",
+              "reading": "+4.5%",
               "v": 1,
               "w": 1
             },
             {
               "key": "y10",
               "name": "US10Y yield",
-              "reading": "4.98% (+0.10)",
+              "reading": "5.03% (+0.05)",
               "v": 0,
               "w": 2
             },
             {
               "key": "usd",
               "name": "US dollar (DXY)",
-              "reading": "+0.7%",
+              "reading": "-0.2%",
               "v": 0,
               "w": 0.5
             },
             {
               "key": "lead",
               "name": "Tech leadership (NDX vs S&P)",
-              "reading": "+0.7%",
+              "reading": "+1.5%",
               "v": 1,
               "w": 1
             },
@@ -867,34 +872,19 @@
           ],
           "changes": {
             "vs": "last week's outlook",
-            "prev_label": "NEUTRAL",
-            "prev_period": "Week of Dec 07 (Sun to Fri) · day 5/5",
-            "score_delta": 0.52,
+            "prev_label": "MODERATE BULLISH",
+            "prev_period": "Week of Dec 14 (Sun to Fri) · day 5/5",
+            "score_delta": 0.11,
             "flips": [
               {
-                "name": "Price trend",
-                "from": -1,
-                "to": 1
-              },
-              {
-                "name": "Position in 20-day range",
+                "name": "10-day momentum vs volatility",
                 "from": 0,
                 "to": 1
-              },
-              {
-                "name": "Trend structure (vs 20d avg)",
-                "from": -1,
-                "to": 1
-              },
-              {
-                "name": "US10Y yield",
-                "from": 1,
-                "to": 0
               }
             ]
           },
-          "target": "2026-12-21",
-          "built_from": "2026-12-18",
+          "target": "2026-12-28",
+          "built_from": "2026-12-24",
           "backtest": {
             "n": 74,
             "winrate": 0.568,
@@ -938,7 +928,7 @@
               "vix"
             ]
           },
-          "ref_price": 27370.68
+          "ref_price": 28272.5
         },
         "monthly": {
           "score": -0.32,
