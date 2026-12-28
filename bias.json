@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 01:59 UTC",
+  "updated": "2026-12-28 09:27 UTC",
   "events_today": [],
   "notes": [
     "ry: source unavailable",
@@ -10,30 +10,30 @@
   ],
   "assets": {
     "XAUUSD": {
-      "price": 3627.5,
+      "price": 3646.7,
       "tf": {
         "daily": {
-          "score": -0.14,
+          "score": 0.07,
           "label": "NEUTRAL",
           "dir": "Neutral",
           "pct": 50,
-          "agree": 0.67,
+          "agree": 0.56,
           "factors": 6,
-          "asof": "2026-12-27",
-          "period": "Outlook for Mon Dec 28 (built from the Sun Dec 27 close)",
-          "status": "upcoming",
+          "asof": "2026-12-24",
+          "period": "Outlook for Fri Dec 25 (built from the Thu Dec 24 close)",
+          "status": "active",
           "drivers": [
             {
               "key": "struct",
               "name": "Structure (close vs yesterday's range)",
-              "reading": "closed inside the range",
-              "v": 0,
+              "reading": "closed above the high",
+              "v": 1,
               "w": 1.5
             },
             {
               "key": "ma",
               "name": "Trend (price vs 20d / 50d avg)",
-              "reading": "-2.0% / -5.5%",
+              "reading": "-1.5% / -5.3%",
               "v": -1,
               "w": 1
             },
@@ -47,21 +47,21 @@
             {
               "key": "range",
               "name": "Position in 20-day range",
-              "reading": "15% of the 20d range",
+              "reading": "29% of the 20d range",
               "v": -1,
               "w": 1
             },
             {
               "key": "mom",
               "name": "10-day momentum vs volatility",
-              "reading": "-0.4 sigma",
+              "reading": "-0.3 sigma",
               "v": 0,
               "w": 1
             },
             {
               "key": "usd",
               "name": "US dollar (DXY)",
-              "reading": "+0.2%",
+              "reading": "-0.3%",
               "v": 0,
               "w": 1.5
             }
@@ -69,45 +69,55 @@
           "changes": {
             "vs": "the previous day's outlook",
             "prev_label": "NEUTRAL",
-            "prev_period": "Close of Thu Dec 24",
-            "score_delta": -0.21,
+            "prev_period": "Close of Wed Dec 23",
+            "score_delta": 0.21,
             "flips": [
               {
                 "name": "Structure (close vs yesterday's range)",
-                "from": 1,
-                "to": 0
+                "from": 0,
+                "to": 1
+              },
+              {
+                "name": "Momentum (MACD histogram)",
+                "from": 0,
+                "to": 1
+              },
+              {
+                "name": "Position in 20-day range",
+                "from": 0,
+                "to": -1
               }
             ]
           },
-          "target": "2026-12-28",
-          "built_from": "2026-12-27",
+          "target": "2026-12-25",
+          "built_from": "2026-12-24",
           "backtest": {
-            "n": 319,
-            "winrate": 0.508,
+            "n": 318,
+            "winrate": 0.509,
             "factors": {
               "ma": {
-                "n": 317,
+                "n": 315,
                 "wr": 0.524
               },
               "range": {
-                "n": 264,
+                "n": 262,
                 "wr": 0.527
-              },
-              "mom": {
-                "n": 111,
-                "wr": 0.577
               },
               "usd": {
                 "n": 173,
                 "wr": 0.491
               },
               "struct": {
-                "n": 210,
-                "wr": 0.481
+                "n": 209,
+                "wr": 0.483
               },
               "macd": {
-                "n": 238,
-                "wr": 0.492
+                "n": 237,
+                "wr": 0.494
+              },
+              "mom": {
+                "n": 110,
+                "wr": 0.582
               }
             },
             "disabled": [
@@ -116,7 +126,7 @@
               "vix"
             ]
           },
-          "ref_price": 3627.5
+          "ref_price": 3646.7
         },
         "weekly": {
           "score": -0.08,
@@ -125,35 +135,35 @@
           "pct": 50,
           "agree": 0.57,
           "factors": 6,
-          "asof": "2026-12-27",
-          "period": "Outlook for the week of Dec 28 (built from the week ending Sun Dec 27)",
-          "status": "upcoming",
+          "asof": "2026-12-24",
+          "period": "Outlook for the week of Dec 28 (built from the week ending Thu Dec 24)",
+          "status": "active",
           "drivers": [
             {
               "key": "range",
               "name": "Position in 20-day range",
-              "reading": "15% of the 20d range",
+              "reading": "29% of the 20d range",
               "v": -1,
               "w": 1
             },
             {
               "key": "mom",
               "name": "10-day momentum vs volatility",
-              "reading": "-0.4 sigma",
+              "reading": "-0.3 sigma",
               "v": 0,
               "w": 1
             },
             {
               "key": "ma",
               "name": "Trend structure (vs 20d avg)",
-              "reading": "-2.0%",
+              "reading": "-1.5%",
               "v": -1,
               "w": 1
             },
             {
               "key": "usd",
               "name": "US dollar (DXY)",
-              "reading": "-0.0%",
+              "reading": "-0.2%",
               "v": 0,
               "w": 1.5
             },
@@ -191,7 +201,7 @@
             ]
           },
           "target": "2026-12-28",
-          "built_from": "2026-12-27",
+          "built_from": "2026-12-24",
           "backtest": {
             "n": 71,
             "winrate": 0.549,
@@ -223,7 +233,7 @@
               "macd"
             ]
           },
-          "ref_price": 3627.5
+          "ref_price": 3646.7
         },
         "monthly": {
           "score": -0.38,
@@ -362,14 +372,14 @@
       "investors": [
         "Large speculators (CFTC, 2026-12-21) are net long 169,813 contracts in gold, +18,575 vs 4 weeks ago: adding to exposure.",
         "VIX 14.8: markets are calm, low demand for protection.",
-        "US dollar +2.5% in 1 month: stronger dollar, a headwind for gold."
+        "US dollar +2.2% in 1 month: stronger dollar, a headwind for gold."
       ],
       "source": "Yahoo XAUUSD=X",
       "zones": {
         "symbol": "GC=F",
         "daily": {
           "tf": "1H",
-          "price": 3625.7,
+          "price": 3615.3,
           "supply": [
             {
               "top": 3652.1,
@@ -378,14 +388,28 @@
               "strength": 2.0,
               "kind": "base",
               "formed": "2026-12-27 23:00",
-              "rec": 0.99,
+              "rec": 0.98,
               "inside": false,
-              "dist": 0.54,
+              "dist": 0.83,
               "conf": [
                 "4H"
               ],
               "score": 60,
               "grade": "B"
+            },
+            {
+              "top": 3659.9,
+              "bottom": 3659.7,
+              "fresh": true,
+              "strength": 4.8,
+              "kind": "swing",
+              "formed": "2026-12-27 23:00",
+              "rec": 0.98,
+              "inside": false,
+              "dist": 1.23,
+              "conf": [],
+              "score": 74,
+              "grade": "A"
             },
             {
               "top": 3708.0,
@@ -394,33 +418,33 @@
               "strength": 3.2,
               "kind": "swing",
               "formed": "2026-12-21 01:00",
-              "rec": 0.84,
+              "rec": 0.82,
               "inside": false,
-              "dist": 2.14,
+              "dist": 2.44,
               "conf": [
                 "4H"
               ],
               "score": 80,
               "grade": "A"
-            },
-            {
-              "top": 3748.2,
-              "bottom": 3740.9,
-              "fresh": false,
-              "strength": 2.9,
-              "kind": "swing",
-              "formed": "2026-12-15 18:00",
-              "rec": 0.69,
-              "inside": false,
-              "dist": 3.18,
-              "conf": [
-                "4H"
-              ],
-              "score": 59,
-              "grade": "B"
             }
           ],
           "demand": [
+            {
+              "top": 3599.8,
+              "bottom": 3597.5,
+              "fresh": true,
+              "strength": 2.0,
+              "kind": "swing",
+              "formed": "2026-12-28 04:00",
+              "rec": 0.99,
+              "inside": false,
+              "dist": -0.43,
+              "conf": [
+                "1D"
+              ],
+              "score": 71,
+              "grade": "A"
+            },
             {
               "top": 3592.2,
               "bottom": 3581.6,
@@ -428,65 +452,48 @@
               "strength": 4.2,
               "kind": "swing",
               "formed": "2026-12-23 15:00",
-              "rec": 0.96,
+              "rec": 0.94,
               "inside": false,
-              "dist": -0.92,
+              "dist": -0.64,
               "conf": [
                 "4H"
               ],
-              "score": 72,
+              "score": 71,
               "grade": "A"
             },
             {
-              "top": 3494.7,
+              "top": 3494.3,
               "bottom": 3471.1,
               "fresh": true,
               "strength": 1.6,
               "kind": "base",
               "formed": "2026-11-25 17:00",
-              "rec": 0.11,
+              "rec": 0.09,
               "inside": false,
-              "dist": -3.61,
+              "dist": -3.35,
               "conf": [
                 "4H",
                 "1D"
               ],
               "score": 70,
               "grade": "A"
-            },
-            {
-              "top": 3472.6,
-              "bottom": 3453.8,
-              "fresh": false,
-              "strength": 5.4,
-              "kind": "swing",
-              "formed": "2026-11-25 15:00",
-              "rec": 0.11,
-              "inside": false,
-              "dist": -4.22,
-              "conf": [
-                "4H",
-                "1D"
-              ],
-              "score": 68,
-              "grade": "A"
             }
           ]
         },
         "weekly": {
           "tf": "4H",
-          "price": 3625.7,
+          "price": 3615.3,
           "supply": [
             {
               "top": 3708.0,
-              "bottom": 3691.8,
+              "bottom": 3691.5,
               "fresh": true,
               "strength": 3.1,
               "kind": "swing",
               "formed": "2026-12-21 00:00",
-              "rec": 0.92,
+              "rec": 0.91,
               "inside": false,
-              "dist": 1.82,
+              "dist": 2.11,
               "conf": [
                 "1H"
               ],
@@ -500,9 +507,9 @@
               "strength": 2.0,
               "kind": "swing",
               "formed": "2026-12-14 00:00",
-              "rec": 0.82,
+              "rec": 0.81,
               "inside": false,
-              "dist": 3.7,
+              "dist": 4.0,
               "conf": [
                 "1H"
               ],
@@ -518,7 +525,7 @@
               "formed": "2026-12-10 12:00",
               "rec": 0.78,
               "inside": false,
-              "dist": 5.27,
+              "dist": 5.58,
               "conf": [
                 "1D"
               ],
@@ -534,13 +541,13 @@
               "strength": 3.3,
               "kind": "swing",
               "formed": "2026-12-23 12:00",
-              "rec": 0.97,
+              "rec": 0.96,
               "inside": false,
-              "dist": -0.92,
+              "dist": -0.64,
               "conf": [
                 "1H"
               ],
-              "score": 66,
+              "score": 65,
               "grade": "A"
             },
             {
@@ -552,7 +559,7 @@
               "formed": "2026-11-25 12:00",
               "rec": 0.58,
               "inside": false,
-              "dist": -4.22,
+              "dist": -3.95,
               "conf": [
                 "1H",
                 "1D"
@@ -564,7 +571,7 @@
         },
         "monthly": {
           "tf": "1D",
-          "price": 3625.7,
+          "price": 3615.3,
           "supply": [
             {
               "top": 3881.2,
@@ -575,7 +582,7 @@
               "formed": "2026-12-09 05:00",
               "rec": 0.95,
               "inside": false,
-              "dist": 4.86,
+              "dist": 5.16,
               "conf": [
                 "4H"
               ],
@@ -591,7 +598,7 @@
               "formed": "2026-11-12 05:00",
               "rec": 0.88,
               "inside": false,
-              "dist": 10.34,
+              "dist": 10.65,
               "conf": [],
               "score": 53,
               "grade": "B"
@@ -605,7 +612,7 @@
               "formed": "2026-09-28 04:00",
               "rec": 0.75,
               "inside": false,
-              "dist": 18.86,
+              "dist": 19.2,
               "conf": [],
               "score": 56,
               "grade": "B"
@@ -621,7 +628,7 @@
               "formed": "2026-12-02 05:00",
               "rec": 0.93,
               "inside": true,
-              "dist": 0.2,
+              "dist": 0.49,
               "conf": [
                 "1H"
               ],
@@ -637,7 +644,7 @@
               "formed": "2026-11-25 05:00",
               "rec": 0.92,
               "inside": false,
-              "dist": -2.91,
+              "dist": -2.63,
               "conf": [
                 "1H",
                 "4H"
@@ -649,74 +656,74 @@
         }
       },
       "cfd": {
-        "price": 3617.93,
-        "yahoo": 3625.7,
-        "offset": -7.77,
+        "price": 3602.82,
+        "yahoo": 3615.3,
+        "offset": -12.48,
         "ticker": "OANDA:XAUUSD",
-        "ts": 1798423154
+        "ts": 1798450042
       },
       "cfd_sym": "GC=F"
     },
     "NASDAQ": {
-      "price": 28020.5,
+      "price": 28272.5,
       "tf": {
         "daily": {
-          "score": -0.27,
-          "label": "SLIGHT BEARISH",
-          "dir": "Bearish",
-          "pct": 59,
-          "agree": 0.67,
+          "score": 0.4,
+          "label": "MODERATE BULLISH",
+          "dir": "Bullish",
+          "pct": 64,
+          "agree": 0.8,
           "factors": 7,
-          "asof": "2026-12-27",
-          "period": "Outlook for Mon Dec 28 (built from the Sun Dec 27 close)",
-          "status": "upcoming",
+          "asof": "2026-12-24",
+          "period": "Outlook for Fri Dec 25 (built from the Thu Dec 24 close)",
+          "status": "active",
           "drivers": [
             {
               "key": "trend",
               "name": "Price trend",
-              "reading": "-0.9% since previous close",
-              "v": -1,
+              "reading": "+0.5% since previous close",
+              "v": 1,
               "w": 2
             },
             {
               "key": "close",
               "name": "Close strength (position in day's range)",
-              "reading": "closed at 7% of the range",
-              "v": -1,
+              "reading": "closed at 65% of the range",
+              "v": 0,
               "w": 1
             },
             {
               "key": "ma",
               "name": "Trend (price vs 20d / 50d avg)",
-              "reading": "+3.3% / +1.1%",
+              "reading": "+4.5% / +1.9%",
               "v": 0,
               "w": 1
             },
             {
               "key": "range",
               "name": "Position in 20-day range",
-              "reading": "87% of the 20d range",
+              "reading": "96% of the 20d range",
               "v": 1,
               "w": 1
             },
             {
               "key": "mom",
               "name": "10-day momentum vs volatility",
-              "reading": "+0.8 sigma",
+              "reading": "+1.1 sigma",
               "v": 1,
               "w": 1
             },
             {
               "key": "usd",
               "name": "US dollar (DXY)",
-              "reading": "+0.2%",
+              "reading": "-0.3%",
               "v": 0,
               "w": 0.5
             },
             {
               "key": "lead",
               "name": "Tech leadership (NDX vs S&P)",
-              "reading": "-1.6%",
+              "reading": "-0.2%",
               "v": -1,
               "w": 1
             }
@@ -724,54 +731,59 @@
           "changes": {
             "vs": "the previous day's outlook",
             "prev_label": "MODERATE BULLISH",
-            "prev_period": "Close of Thu Dec 24",
-            "score_delta": -0.67,
+            "prev_period": "Close of Wed Dec 23",
+            "score_delta": -0.27,
             "flips": [
               {
-                "name": "Price trend",
+                "name": "Close strength (position in day's range)",
                 "from": 1,
-                "to": -1
+                "to": 0
               },
               {
-                "name": "Close strength (position in day's range)",
+                "name": "10-day momentum vs volatility",
                 "from": 0,
+                "to": 1
+              },
+              {
+                "name": "Tech leadership (NDX vs S&P)",
+                "from": 1,
                 "to": -1
               }
             ]
           },
-          "target": "2026-12-28",
-          "built_from": "2026-12-27",
+          "target": "2026-12-25",
+          "built_from": "2026-12-24",
           "backtest": {
-            "n": 364,
-            "winrate": 0.519,
+            "n": 362,
+            "winrate": 0.522,
             "factors": {
               "trend": {
-                "n": 308,
-                "wr": 0.497
+                "n": 306,
+                "wr": 0.5
               },
               "close": {
-                "n": 277,
-                "wr": 0.527
-              },
-              "lead": {
-                "n": 292,
-                "wr": 0.497
+                "n": 276,
+                "wr": 0.529
               },
               "usd": {
                 "n": 173,
                 "wr": 0.491
+              },
+              "lead": {
+                "n": 290,
+                "wr": 0.497
               },
               "ma": {
                 "n": 297,
                 "wr": 0.539
               },
               "range": {
-                "n": 293,
-                "wr": 0.522
+                "n": 292,
+                "wr": 0.524
               },
               "mom": {
-                "n": 114,
-                "wr": 0.553
+                "n": 113,
+                "wr": 0.558
               }
             },
             "disabled": [
@@ -781,44 +793,44 @@
               "vix"
             ]
           },
-          "ref_price": 28020.5
+          "ref_price": 28272.5
         },
         "weekly": {
-          "score": 0.63,
-          "label": "MODERATE BULLISH",
+          "score": 0.74,
+          "label": "STRONG BULLISH",
           "dir": "Bullish",
-          "pct": 75,
+          "pct": 79,
           "agree": 1.0,
           "factors": 8,
-          "asof": "2026-12-27",
-          "period": "Outlook for the week of Dec 28 (built from the week ending Sun Dec 27)",
-          "status": "upcoming",
+          "asof": "2026-12-24",
+          "period": "Outlook for the week of Dec 28 (built from the week ending Thu Dec 24)",
+          "status": "active",
           "drivers": [
             {
               "key": "trend",
               "name": "Price trend",
-              "reading": "+2.4% since Sunday open",
+              "reading": "+3.3% since Sunday open",
               "v": 1,
               "w": 2
             },
             {
               "key": "range",
               "name": "Position in 20-day range",
-              "reading": "87% of the 20d range",
+              "reading": "96% of the 20d range",
               "v": 1,
               "w": 1
             },
             {
               "key": "mom",
               "name": "10-day momentum vs volatility",
-              "reading": "+0.8 sigma",
+              "reading": "+1.1 sigma",
               "v": 1,
               "w": 1
             },
             {
               "key": "ma",
               "name": "Trend structure (vs 20d avg)",
-              "reading": "+3.3%",
+              "reading": "+4.5%",
               "v": 1,
               "w": 1
             },
@@ -832,15 +844,15 @@
             {
               "key": "usd",
               "name": "US dollar (DXY)",
-              "reading": "-0.0%",
+              "reading": "-0.2%",
               "v": 0,
               "w": 0.5
             },
             {
               "key": "lead",
               "name": "Tech leadership (NDX vs S&P)",
-              "reading": "+0.6%",
-              "v": 0,
+              "reading": "+1.5%",
+              "v": 1,
               "w": 1
             },
             {
@@ -855,22 +867,17 @@
             "vs": "last week's outlook",
             "prev_label": "MODERATE BULLISH",
             "prev_period": "Week of Dec 14 (Sun to Fri) · day 5/5",
-            "score_delta": 0.0,
+            "score_delta": 0.11,
             "flips": [
               {
                 "name": "10-day momentum vs volatility",
                 "from": 0,
                 "to": 1
-              },
-              {
-                "name": "Tech leadership (NDX vs S&P)",
-                "from": 1,
-                "to": 0
               }
             ]
           },
           "target": "2026-12-28",
-          "built_from": "2026-12-27",
+          "built_from": "2026-12-24",
           "backtest": {
             "n": 74,
             "winrate": 0.568,
@@ -914,7 +921,7 @@
               "vix"
             ]
           },
-          "ref_price": 28020.5
+          "ref_price": 28272.5
         },
         "monthly": {
           "score": -0.32,
@@ -1057,44 +1064,44 @@
         "Large speculators (CFTC, 2026-12-21) are net long 41,209 contracts in Nasdaq, +25,448 vs 4 weeks ago: adding to exposure.",
         "US10Y 5.03% (+0.12 in 1 month): rising yields pressure growth stocks.",
         "VIX 14.8: markets are calm, low demand for protection.",
-        "Tech vs S&P 500 over 1 month: +4.2% -> investors are rotating into tech.",
-        "US dollar +2.5% in 1 month: dollar moving, watch the reaction in risk assets."
+        "Tech vs S&P 500 over 1 month: +4.4% -> investors are rotating into tech.",
+        "US dollar +2.2% in 1 month: dollar moving, watch the reaction in risk assets."
       ],
       "source": "Yahoo NQ=F",
       "zones": {
         "symbol": "NQ=F",
         "daily": {
           "tf": "1H",
-          "price": 28009.0,
+          "price": 27973.0,
           "supply": [
             {
-              "top": 28143.25,
-              "bottom": 28106.75,
+              "top": 28082.5,
+              "bottom": 28049.0,
               "fresh": true,
-              "strength": 1.2,
+              "strength": 1.4,
               "kind": "base",
-              "formed": "2026-12-28 01:00",
-              "rec": 1.0,
+              "formed": "2026-12-28 07:00",
+              "rec": 0.99,
               "inside": false,
-              "dist": 0.35,
+              "dist": 0.27,
               "conf": [],
-              "score": 56,
+              "score": 57,
               "grade": "B"
             },
             {
               "top": 28361.25,
               "bottom": 28272.5,
               "fresh": true,
-              "strength": 1.4,
+              "strength": 1.5,
               "kind": "base",
               "formed": "2026-12-27 23:00",
-              "rec": 0.99,
+              "rec": 0.98,
               "inside": false,
-              "dist": 0.94,
+              "dist": 1.07,
               "conf": [
                 "4H"
               ],
-              "score": 72,
+              "score": 73,
               "grade": "A"
             },
             {
@@ -1104,9 +1111,9 @@
               "strength": 4.4,
               "kind": "swing",
               "formed": "2026-12-24 16:30",
-              "rec": 0.99,
+              "rec": 0.97,
               "inside": false,
-              "dist": 1.23,
+              "dist": 1.36,
               "conf": [
                 "4H"
               ],
@@ -1116,33 +1123,33 @@
           ],
           "demand": [
             {
-              "top": 27755.25,
+              "top": 27754.0,
               "bottom": 27701.0,
               "fresh": true,
               "strength": 4.2,
               "kind": "swing",
               "formed": "2026-12-23 14:00",
-              "rec": 0.95,
+              "rec": 0.94,
               "inside": false,
-              "dist": -0.91,
+              "dist": -0.78,
               "conf": [],
-              "score": 74,
+              "score": 73,
               "grade": "A"
             },
             {
-              "top": 27676.25,
+              "top": 27678.0,
               "bottom": 27648.0,
               "fresh": true,
               "strength": 2.2,
               "kind": "swing",
               "formed": "2026-12-23 06:00",
-              "rec": 0.94,
+              "rec": 0.92,
               "inside": false,
-              "dist": -1.19,
+              "dist": -1.05,
               "conf": [
                 "4H"
               ],
-              "score": 73,
+              "score": 72,
               "grade": "A"
             },
             {
@@ -1152,9 +1159,9 @@
               "strength": 7.7,
               "kind": "swing",
               "formed": "2026-12-18 13:00",
-              "rec": 0.81,
+              "rec": 0.8,
               "inside": false,
-              "dist": -1.71,
+              "dist": -1.58,
               "conf": [
                 "4H"
               ],
@@ -1165,18 +1172,34 @@
         },
         "weekly": {
           "tf": "4H",
-          "price": 28009.0,
+          "price": 27973.0,
           "supply": [
             {
+              "top": 28283.0,
+              "bottom": 28106.75,
+              "fresh": true,
+              "strength": 1.2,
+              "kind": "base",
+              "formed": "2026-12-28 04:00",
+              "rec": 0.99,
+              "inside": false,
+              "dist": 0.48,
+              "conf": [
+                "1H"
+              ],
+              "score": 70,
+              "grade": "A"
+            },
+            {
               "top": 28577.5,
-              "bottom": 28291.5,
+              "bottom": 28297.5,
               "fresh": false,
               "strength": 4.0,
               "kind": "base",
               "formed": "2026-11-05 12:00",
               "rec": 0.29,
               "inside": false,
-              "dist": 1.01,
+              "dist": 1.16,
               "conf": [
                 "1H",
                 "1D"
@@ -1186,48 +1209,32 @@
             },
             {
               "top": 29707.25,
-              "bottom": 29566.25,
+              "bottom": 29566.0,
               "fresh": true,
               "strength": 2.1,
               "kind": "base",
               "formed": "2026-10-29 20:00",
-              "rec": 0.2,
+              "rec": 0.19,
               "inside": false,
-              "dist": 5.56,
+              "dist": 5.69,
               "conf": [
                 "1D"
               ],
               "score": 70,
               "grade": "A"
-            },
-            {
-              "top": 30009.0,
-              "bottom": 29847.75,
-              "fresh": true,
-              "strength": 1.6,
-              "kind": "base",
-              "formed": "2026-10-28 20:00",
-              "rec": 0.18,
-              "inside": false,
-              "dist": 6.56,
-              "conf": [
-                "1D"
-              ],
-              "score": 66,
-              "grade": "A"
             }
           ],
           "demand": [
             {
-              "top": 26221.5,
+              "top": 26221.25,
               "bottom": 26062.0,
               "fresh": true,
               "strength": 5.2,
               "kind": "swing",
               "formed": "2026-12-16 16:00",
-              "rec": 0.87,
+              "rec": 0.86,
               "inside": false,
-              "dist": -6.38,
+              "dist": -6.26,
               "conf": [],
               "score": 73,
               "grade": "A"
@@ -1239,23 +1246,23 @@
               "strength": 3.5,
               "kind": "swing",
               "formed": "2026-12-16 00:00",
-              "rec": 0.86,
+              "rec": 0.85,
               "inside": false,
-              "dist": -7.34,
+              "dist": -7.22,
               "conf": [],
               "score": 68,
               "grade": "A"
             },
             {
-              "top": 25745.25,
+              "top": 25745.75,
               "bottom": 25638.25,
               "fresh": true,
               "strength": 2.3,
               "kind": "swing",
               "formed": "2026-12-11 08:00",
-              "rec": 0.8,
+              "rec": 0.79,
               "inside": false,
-              "dist": -8.08,
+              "dist": -7.96,
               "conf": [
                 "1D"
               ],
@@ -1266,7 +1273,7 @@
         },
         "monthly": {
           "tf": "1D",
-          "price": 28009.0,
+          "price": 27973.0,
           "supply": [
             {
               "top": 28969.0,
@@ -1277,7 +1284,7 @@
               "formed": "2026-11-04 05:00",
               "rec": 0.86,
               "inside": false,
-              "dist": 1.99,
+              "dist": 2.12,
               "conf": [
                 "4H"
               ],
@@ -1293,7 +1300,7 @@
               "formed": "2026-10-30 04:00",
               "rec": 0.85,
               "inside": false,
-              "dist": 5.54,
+              "dist": 5.68,
               "conf": [
                 "4H"
               ],
@@ -1309,11 +1316,9 @@
               "formed": "2026-10-28 04:00",
               "rec": 0.84,
               "inside": false,
-              "dist": 7.04,
-              "conf": [
-                "4H"
-              ],
-              "score": 87,
+              "dist": 7.17,
+              "conf": [],
+              "score": 72,
               "grade": "A"
             }
           ],
@@ -1327,7 +1332,7 @@
               "formed": "2026-12-16 05:00",
               "rec": 0.97,
               "inside": false,
-              "dist": -7.89,
+              "dist": -7.77,
               "conf": [
                 "4H"
               ],
@@ -1343,7 +1348,7 @@
               "formed": "2026-04-13 04:00",
               "rec": 0.31,
               "inside": false,
-              "dist": -10.81,
+              "dist": -10.7,
               "conf": [],
               "score": 47,
               "grade": "B"
@@ -1357,7 +1362,7 @@
               "formed": "2026-03-31 04:00",
               "rec": 0.28,
               "inside": false,
-              "dist": -17.46,
+              "dist": -17.35,
               "conf": [],
               "score": 67,
               "grade": "A"
