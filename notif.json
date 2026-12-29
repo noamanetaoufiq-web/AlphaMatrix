@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:43+00:00",
+ "updated": "2026-12-29T15:33+00:00",
  "sessions": {
   "2026-12-17_ny": {
    "texts": [
@@ -59,6 +59,16 @@
    "plan": "",
    "src": "template",
    "at": "2026-12-25T14:43+00:00"
+  },
+  "2026-12-29_ny": {
+   "texts": [
+    "Hey {name}, the New York session is now open. ",
+    "{name}, New York just started. "
+   ],
+   "recap": "",
+   "plan": "",
+   "src": "template",
+   "at": "2026-12-29T15:33+00:00"
   }
  }
 }
