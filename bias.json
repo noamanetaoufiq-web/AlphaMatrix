@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 01:15 UTC",
+  "updated": "2027-01-01 01:55 UTC",
   "events_today": [],
   "notes": [
     "ry: source unavailable",
@@ -424,7 +424,7 @@
           ],
           "demand": [
             {
-              "top": 3563.6,
+              "top": 3563.9,
               "bottom": 3561.0,
               "fresh": true,
               "strength": 2.6,
@@ -452,7 +452,7 @@
               "grade": "B"
             },
             {
-              "top": 3530.4,
+              "top": 3530.5,
               "bottom": 3519.4,
               "fresh": true,
               "strength": 4.6,
@@ -492,14 +492,14 @@
             },
             {
               "top": 3663.4,
-              "bottom": 3658.1,
+              "bottom": 3658.5,
               "fresh": false,
               "strength": 2.7,
               "kind": "swing",
               "formed": "2026-12-24 14:30",
               "rec": 0.91,
               "inside": false,
-              "dist": 1.93,
+              "dist": 1.94,
               "conf": [
                 "1H"
               ],
@@ -508,14 +508,14 @@
             },
             {
               "top": 3708.0,
-              "bottom": 3691.8,
+              "bottom": 3691.5,
               "fresh": true,
               "strength": 3.1,
               "kind": "swing",
               "formed": "2026-12-21 00:00",
               "rec": 0.84,
               "inside": false,
-              "dist": 2.87,
+              "dist": 2.86,
               "conf": [
                 "1H"
               ],
@@ -1084,7 +1084,7 @@
             },
             {
               "top": 28196.0,
-              "bottom": 28178.75,
+              "bottom": 28179.0,
               "fresh": false,
               "strength": 7.5,
               "kind": "swing",
@@ -1102,7 +1102,7 @@
               "top": 28361.25,
               "bottom": 28272.5,
               "fresh": true,
-              "strength": 1.4,
+              "strength": 1.5,
               "kind": "base",
               "formed": "2026-12-27 23:00",
               "rec": 0.81,
@@ -1111,7 +1111,7 @@
               "conf": [
                 "4H"
               ],
-              "score": 70,
+              "score": 71,
               "grade": "A"
             }
           ],
@@ -1133,7 +1133,7 @@
               "grade": "A"
             },
             {
-              "top": 26827.75,
+              "top": 26828.0,
               "bottom": 26803.25,
               "fresh": true,
               "strength": 4.1,
@@ -1149,7 +1149,7 @@
               "grade": "A"
             },
             {
-              "top": 26326.25,
+              "top": 26326.75,
               "bottom": 26231.5,
               "fresh": true,
               "strength": 1.8,
@@ -1186,14 +1186,14 @@
             },
             {
               "top": 28196.0,
-              "bottom": 28148.25,
+              "bottom": 28146.0,
               "fresh": true,
               "strength": 4.9,
               "kind": "swing",
               "formed": "2026-12-30 12:00",
               "rec": 0.97,
               "inside": false,
-              "dist": 2.47,
+              "dist": 2.46,
               "conf": [
                 "1H"
               ],
@@ -1202,14 +1202,14 @@
             },
             {
               "top": 28577.5,
-              "bottom": 28291.5,
+              "bottom": 28297.5,
               "fresh": false,
               "strength": 4.0,
               "kind": "base",
               "formed": "2026-11-05 12:00",
               "rec": 0.22,
               "inside": false,
-              "dist": 2.99,
+              "dist": 3.01,
               "conf": [
                 "1H",
                 "1D"
@@ -1236,7 +1236,7 @@
               "grade": "A"
             },
             {
-              "top": 26221.5,
+              "top": 26221.25,
               "bottom": 26062.0,
               "fresh": true,
               "strength": 5.2,
@@ -1250,7 +1250,7 @@
               "grade": "A"
             },
             {
-              "top": 25745.25,
+              "top": 25745.75,
               "bottom": 25638.25,
               "fresh": true,
               "strength": 2.3,
